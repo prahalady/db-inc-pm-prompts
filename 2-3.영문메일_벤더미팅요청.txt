@@ -1,0 +1,32 @@
+From: james.carter@globalsolutionsvendor.com
+To: pm-team@dbinc.co.kr
+Subject: Request for Product Demo & Technical Support Meeting – NextGen Core Banking Platform
+Date: Tue, 07 Jul 2026 09:14:22 +0900 (KST)
+
+Dear DB Inc. Project Team,
+
+I hope this email finds you well. My name is James Carter, Solutions Architect at Global Solutions Vendor (GSV), and I am reaching out regarding our messaging/caching middleware platform that may be relevant to your ongoing "NextGen Financial System" project.
+
+We would like to propose a product demo and technical discussion session covering the following topics:
+
+1. Live demonstration of our distributed messaging solution (throughput benchmarks under financial-grade transaction loads)
+2. Technical Q&A on high-availability configuration and disaster recovery options
+3. Discussion of licensing models suitable for a 10-month implementation timeline
+4. Proof-of-Concept (PoC) support scope and technical documentation we can provide
+
+We would like to suggest the following time slots (all times KST):
+- Option A: Wednesday, July 9, 10:00 AM
+- Option B: Thursday, July 10, 2:00 PM
+
+The meeting would be conducted via Zoom and would take approximately 60 minutes. On our side, we plan to have our Solutions Architect, a Technical Account Manager, and a Regional Sales Director joining.
+
+Please let us know which time works best for your team, and kindly share the names/roles of attendees from your side so we can tailor the demo accordingly.
+
+We look forward to the opportunity to collaborate with DB Inc. on this project.
+
+Best regards,
+James Carter
+Solutions Architect
+Global Solutions Vendor (GSV)
+james.carter@globalsolutionsvendor.com
++1-415-555-0192
